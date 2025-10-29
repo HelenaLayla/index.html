@@ -1,0 +1,308 @@
+<!DOCTYPE html> 
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gucci Brasil</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Didot&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a2d9a4d1c4.js" crossorigin="anonymous"></script> <!-- Ícones FontAwesome -->
+
+  <style>
+    
+  { margin:0;
+  padding: 0;
+  box-sizing: border-box }
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: white;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Lado esquerdo */
+header .left a {
+  text-decoration: none;
+  color: black;
+  font-weight: 300;
+}
+
+header .left a i {
+  margin-right: 5px;
+}
+
+/* Logo central */
+header .center .logo {
+  font-family: 'Didot', serif;
+  font-size: 26px;
+  letter-spacing: 6px;
+  color: black;
+}
+
+/* Lado direito */
+header .right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+header .right a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+header .right a.icon i {
+  font-size: 16px;
+}
+
+
+.hero {
+  margin-top: 90px;
+  height: 100vh;
+  background: url('https://media.gucci.com/content/HeroRegularStandard_1600x675/1753087523/HeroRegularStandard_Gucci-FW25-JULY25-250603-05-015-w1-C_001_Default.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.3);
+}
+
+.hero .overlay {
+  position: relative;
+  text-align: center;
+  z-index: 1;
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero h2 {
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 16px;
+  font-weight: 300;
+}
+
+/* ======================== GRID GALERIA ======================== */
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  gap: 10px;
+  background-color: #f7f4ef;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container > div {
+  background-color: rgba(255,255,255,0.95);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.container > div.header {
+  grid-area: header;
+  text-align: center;
+  font-family: 'Didot', serif;
+  font-size: 26px;
+  letter-spacing: 3px;
+  border-bottom: 2px solid #c6a664;
+  color: #123524;
+}
+
+.container > div.menu {
+  grid-area: menu;
+  border-right: 2px solid #c6a664;
+}
+
+.container > div.menu a {
+  display: block;
+  text-decoration: none;
+  color: #9b1b30;
+  font-weight: bold;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}
+
+.container > div.menu a:hover {
+  color: #c6a664;
+}
+
+.container > div.content {
+  grid-area: content;
+}
+
+.container > div.content h3 {
+  font-family: 'Didot', serif;
+  font-size: 22px;
+  color: #123524;
+  margin-bottom: 15px;
+}
+
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.6s ease, filter 0.4s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  filter: brightness(0.9);
+  cursor: pointer;
+}
+
+.container > div.footer {
+  grid-area: footer;
+  background-color: #111;
+  color: #eee;
+  text-align: center;
+  border-top: 2px solid #c6a664;
+  padding: 25px;
+  font-family: 'Didot', serif;
+}
+
+.container > div.footer h4 {
+  color: #c6a664;
+  letter-spacing: 2px;
+  font-size: 18px;
+}
+
+.container > div.footer p {
+  font-size: 14px;
+  color: #ccc;
+  margin-top: 5px;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="left">
+      <a href="" class="contact"><i class="fas fa-plus"></i> Contact Us</a>
+    </div>
+
+    <div class="center">
+      <h1 class="logo">GUCCI</h1>
+    </div>
+
+    <div class="right">
+      <a href="#" class="icon"><i class="fas fa-search"></i></a>
+      <a href="#" class="menu">MENU</a>
+      <a href="https://wa.me/qr/XATQOOEWXOQHN1" class="icon">CONTACT ME<i class="fas fa-bars"></i></a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="overlay">
+      <h2>GUCCI BRASIL: SELEÇÃO ESPECIAL</h2>
+      <p>Descubra a seleção de modelos masculinas e femininas nos desfiles Gucci Brasil.</p>
+      <p>E uma pouquinho da ressureição da sensualidade na Gucci</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="header"><h2> 2025 Models</h2></div>
+
+    <div class="menu">
+      <a href="#">Parade in Londres</a>
+      <a href="#">Parade in Franch</a>
+      <a href="#">Acessórios</a>
+      <a href="#">Bastidores</a>
+      <h2><i>A RESSUREIÇÃO E A SENSUALIDADE<br> DE TOM FORD.</i></h2><br><h4>Quatro anos antes de dizer adeus às suas ações da Gucci, Maurizio tomou uma
+         decisão crucial para a marca: contratou Dawn Mello, a diretora de moda das famosas lojas Bergdorf Goodman. Mello tinha perfeita 
+         consciência de como o luxo e a exclusividade são interligados; a primeira coisa que fez foi fechar algumas lojas da Gucci.<br> Dos mais
+        de mil pontos de venda, apenas 180 continuaram abertos. Além disso, ela manteve apenas três contratos de licença (para fabricação de relógios,
+        óculos e perfumes) e relançou os modelos clássicos da marca. Ao estabelecer-se em Florença, ela convidou o jovem e desconhecido Tom Ford, que
+         em 1994 assumiu o cargo de diretor criativo.<br></h4>
+
+        <b>Ao assumir o cargo de diretor criativo, Tom Ford assumiu uma missão quase 
+        impossível: fazer com que as pessoas voltassem a sonhar com a Gucci.<br> Ford percebeu que
+        a elegância intelectual que dominava as passarelas na época não ajudaria a aumentar as vendas. Em vez disso,
+        concluiu que um viés mais sensual e provocativo, tanto nas coleções quanto nas campanhas publicitárias, seria mais eficaz.<br>
+        Tom Ford introduziu vestidos de festa com decotes profundos, ternos de veludo vermelho, tops amarrados na cintura e shorts estilo
+        lingerie.<br> Para documentar e promover sua linha de roupas ousadas, ele convocou a estilista Carine Roitfeld e o fotógrafo Mario Testino,
+         que o ajudaram a criar campanhas polêmicas e memoráveis. A estratégia de Tom Ford deu resultados: em 1995, os lucros da Gucci quase
+         dobraram.</b></h4>
+    </div>
+
+
+    <div class="content">
+        
+      <h3>Galeria Gucci Models</h3>
+      <div class="gallery">
+        <img src="modelo1.jpg" alt="Modelo 1">
+        <img src="modelo2.avif" alt="Modelo 2">
+        <img src="modelo3.webp" alt="Modelo 3">
+        <img src="modelo4.webp" alt="modelo4">
+
+        <img src="Modelo5.jpg" alt="Modelo 5" >
+        <img src="Modelo6.webp" alt="Modelo 6">
+        <img src="Modelo7.webp" alt="modelo7" >
+        <img src="Modelo8.avif" alt="modelo8>">
+        <img src="modelo9.webp" alt="modelo9">
+        <img src="modelo10.jpg" alt="modelo10">
+        <img src="modelo11.webp" alt="modelo11">
+        <img src="modelo12.webp" alt="modelo11">
+        <img src="modelo13.jpg" alt="modelo13">
+        <img src="modelo14.jpg" alt="modelo14">
+        <img src="modelo15.webp" alt="modelo16">
+        <img src="modelo16.jpg" alt="modelo17">
+        <img src="modelo17.jpg" alt="modelo18">
+        <img src="modelo18.jpg" alt="modelo19">
+        <img src="modelo21.jpg" alt="modelo20">
+        <img src="modelo20.jpg" alt="modelo21">
+        
+        
+      </div>
+    </div>
+
+    <div class="footer">
+      <h4>GUCCI BRASIL — Edição 2025</h4>
+      <p>Elegância. Arte. Moda.</p>
+      <p> Inspirado por Helena Layla ©</p>
+    </div>
+  </div>
+
+</body>
+</html>
